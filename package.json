@@ -1,0 +1,13 @@
+{
+  "name": "ov-bremen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "update": "node scripts/update.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "typescript": "6.0.3"
+  }
+}

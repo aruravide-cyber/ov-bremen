@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OV Bremen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  color-scheme: dark;
+  --bg:#000; --surface:#18171b; --raise:#26242b;
+  --text:#f3efe8; --muted:#9b958d; --lamp:#f0b44c; --line:rgba(243,239,232,.12);
+  --display:"Big Shoulders Display","Oswald","Arial Narrow",Impact,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --g:18px;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (min-width:900px){ :root{ --g:48px; } }
+html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 15px/1.45 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:4px}
+
+/* Header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;justify-content:space-between;height:52px;padding:0 var(--g);background:linear-gradient(rgba(0,0,0,.85),transparent)}
+.mark{display:flex;align-items:center;gap:8px;font:900 24px/1 var(--display)}
+.mark i{font-style:normal;background:var(--lamp);color:#1b1306;padding:3px 6px 2px;border-radius:3px}
+.note{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:4px 9px;border-radius:12px}
+
+/* Poster art */
+.poster{position:relative;container-type:inline-size;aspect-ratio:2/3;border-radius:6px;overflow:hidden;isolation:isolate;
+  background:radial-gradient(90% 60% at var(--x) var(--y),var(--p2) 0,transparent 70%),linear-gradient(165deg,var(--p1) 35%,#000 100%);
+  transition:transform .15s}
+.poster::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.3;mix-blend-mode:overlay;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.pk{position:absolute;top:7cqw;left:7cqw;right:7cqw;font:600 6.5cqw/1.15 var(--body);color:rgba(255,255,255,.82)}
+.pt{position:absolute;left:7cqw;right:5cqw;bottom:14cqw;font:900 var(--fs,21cqw)/.84 var(--display);text-transform:uppercase;color:#fff8ec;text-shadow:0 1px 18px rgba(0,0,0,.35)}
+.pc{position:absolute;left:7cqw;bottom:6cqw;font:500 5.5cqw/1 var(--body);color:rgba(255,255,255,.65)}
+.art .poster{aspect-ratio:auto;height:100%;border-radius:0;container-type:normal}
+.poster img,.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art picture{position:absolute;inset:0}
+.status{margin:80px var(--g);color:var(--muted)}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;min-height:min(78vh,640px);display:flex;align-items:flex-end;margin-top:-52px}
+.hero .art{position:absolute;inset:0;z-index:-1}
+.art::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 3%,rgba(0,0,0,.55) 42%,rgba(0,0,0,.1) 72%,rgba(0,0,0,.55))}
+.hero-body{width:100%;padding:0 var(--g) 6px}
+.kicker{margin:0 0 6px;font:600 13px/1.2 var(--body);color:var(--lamp)}
+.hero-title{margin:0;max-width:12ch;font:900 var(--size)/.86 var(--display);text-transform:uppercase}
+.hero-title button{font:inherit;text-transform:inherit;text-align:left}
+.genres{margin:14px 0 16px;color:var(--muted);font-size:14px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:6px;font-weight:600;font-size:15px;background:rgba(243,239,232,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.btn svg{width:18px;height:18px}
+.btn.primary{background:var(--text);color:#000}
+.btn.on{background:rgba(240,180,76,.18);color:var(--lamp)}
+
+/* Ticket stub */
+.stub{display:inline-flex;align-items:center;gap:14px;margin-top:18px;padding:10px 22px;background:var(--lamp);color:#1b1306;border-radius:4px;
+  -webkit-mask:radial-gradient(circle 8px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 8px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat;
+  mask:radial-gradient(circle 8px at 0 50%,#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 8px at 100% 50%,#0000 97%,#000) right/51% 100% no-repeat}
+.stub-time{font:900 38px/1 var(--display);padding-right:14px;border-right:1.5px dashed rgba(27,19,6,.45)}
+.stub-info{display:grid;gap:1px;font-size:13px;line-height:1.3}
+.stub-info b{font-weight:600}
+.stub .fmt{color:#1b1306;margin-top:3px}
+
+/* Filters */
+.filters{margin-top:22px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:0 var(--g);scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);font-size:14px;color:var(--muted);white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--text);color:#000;border-color:var(--text)}
+.sub{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px var(--g) 0}
+.segs{display:inline-flex;background:var(--surface);border-radius:8px;padding:3px}
+.seg{height:30px;padding:0 12px;border-radius:6px;font-size:13px;font-weight:600;color:var(--muted)}
+.seg[aria-pressed="true"]{background:var(--raise);color:var(--text)}
+.cinema select{-webkit-appearance:none;appearance:none;height:36px;max-width:100%;padding:0 34px 0 12px;border:0;border-radius:8px;color:var(--text);font:500 13px var(--body);
+  background:var(--surface) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239b958d' stroke-width='2.4' stroke-linecap='round'><path d='M6 9l6 6 6-6'/></svg>") no-repeat right 10px center/14px}
+
+/* Rows */
+.row{margin-top:28px}
+.row h2{margin:0 var(--g) 10px;font:600 18px/1.2 var(--body)}
+.scroller{display:flex;gap:10px;overflow-x:auto;padding:0 var(--g) 4px;scroll-snap-type:x proximity;scroll-padding:0 var(--g);scrollbar-width:none}
+.scroller::-webkit-scrollbar{display:none}
+.card{flex:none;width:clamp(128px,34vw,180px);scroll-snap-align:start;text-align:left}
+.card:active .poster{transform:scale(.97)}
+.when{display:block;margin-top:7px;font-size:12.5px;color:var(--muted)}
+.empty{margin:36px var(--g);padding:28px 20px;border:1px dashed var(--line);border-radius:8px;text-align:center;color:var(--muted)}
+.empty p{margin:0 0 14px}
+.legend{margin:40px var(--g) 30px;font-size:12.5px;color:var(--muted);line-height:1.6}
+
+/* Film sheet */
+.sheet{position:fixed;inset:0;z-index:40;background:var(--bg);transform:translateY(100%);transition:transform .34s cubic-bezier(.2,.8,.2,1)}
+.sheet.open{transform:none}
+.sheet[hidden]{display:none}
+.sheet-scroll{height:100%;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-top:env(safe-area-inset-top,0px);padding-bottom:calc(env(safe-area-inset-bottom,0px) + 32px)}
+.close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:14px;z-index:5;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.close svg{width:18px;height:18px}
+.sheet .art{position:relative;height:min(46vh,380px)}
+.sheet-body{position:relative;max-width:720px;margin:-72px auto 0;padding:0 var(--g)}
+.sheet-title{margin:0;font:900 var(--size)/.88 var(--display);text-transform:uppercase}
+.meta{display:flex;gap:14px;margin:12px 0 16px;color:var(--muted);font-size:14px}
+.syn{margin:20px 0 10px;max-width:60ch;font-size:16px;line-height:1.55}
+.credits{margin:0;color:var(--text);font-size:14px;line-height:1.65}
+.credits span{color:var(--muted);margin-right:6px}
+.sheet h3{margin:30px 0 0;font:600 18px var(--body)}
+.day h4{margin:18px 0 2px;font:600 13px var(--body);color:var(--lamp)}
+.show{display:grid;grid-template-columns:62px 1fr auto auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.show-time{font:900 26px/1 var(--display)}
+.show-where{display:flex;flex-direction:column;align-items:flex-start;gap:4px;font-size:14px}
+.fmt{display:inline-block;padding:3px 5px;border:1px solid currentColor;border-radius:3px;font:600 10.5px/1 var(--body);color:var(--lamp)}
+.pill{display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:17px;background:var(--raise);font-size:13px;font-weight:600}
+.bell{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--raise)}
+.bell svg{width:16px;height:16px}
+.muted{color:var(--muted)}
+
+@media (prefers-reduced-motion:reduce){ .sheet,.poster{transition:none} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="mark"><i>OV</i>Bremen</div>
+  <span class="note" id="updated"></span>
+</header>
+
+<main>
+  <section class="hero" id="hero"></section>
+  <nav class="filters" aria-label="Filters">
+    <div class="chips" id="days"></div>
+    <div class="sub">
+      <div class="segs" id="formats"></div>
+      <label class="cinema"><select id="cinema" aria-label="Cinema"></select></label>
+    </div>
+  </nav>
+  <div id="rows"></div>
+  <p class="legend">OV has no subtitles. OmU has German subtitles. OmeU has English subtitles.</p>
+</main>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true">
+  <button class="close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="sheet-scroll" id="sheet-scroll"></div>
+</div>
+
+<script>
+/* ---------- Data (written by the daily update) ---------- */
+let DATA = null;
+const ARTHOUSE = new Set(['A1625', 'A0588', 'A0066', 'A1366', 'A0696', 'A1378']);
+const cinemaName = id => DATA.cinemas[id];
+const trailerUrl = f => `https://www.youtube.com/watch?v=${encodeURIComponent(f.trailer)}`;
+
+/* ---------- Dates (Bremen time) ---------- */
+const berlin = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin' }).format(d);
+const dayFromToday = n => berlin(new Date(Date.now() + n * 86400000));
+const today = () => dayFromToday(0);
+const nowHM = () => new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+function dayLabel(iso) {
+  if (iso === today()) return 'Today';
+  if (iso === dayFromToday(1)) return 'Tomorrow';
+  return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+}
+
+/* ---------- Helpers ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const byTime = (a, b) => (a.date + a.time).localeCompare(b.date + b.time);
+const filmById = id => { const f = DATA.films.find(x => x.id === id); if (!f) throw new Error(`Unknown film: ${id}`); return f; };
+const titleSize = f => f.title.length <= 14 ? 'clamp(64px,19vw,150px)' : f.title.length <= 28 ? 'clamp(48px,13vw,110px)' : 'clamp(38px,10vw,84px)';
+
+const ICON = {
+  play: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',
+  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  bell: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>'
+};
+
+/* ---------- Generated poster art (when TMDB has no poster) ---------- */
+const PALETTES = [['#3a0d0d', '#e0782f'], ['#0d2233', '#c9a227'], ['#0b1a14', '#9fb8a3'], ['#1a0614', '#d23a6b'], ['#06142a', '#3fa7ff'], ['#2a1a0a', '#d9a066'], ['#1d1033', '#f2c14e']];
+function artStyle(f) {
+  const h = [...f.title].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 7);
+  const [p1, p2] = PALETTES[h % PALETTES.length];
+  return `--p1:${p1};--p2:${p2};--x:${20 + (h % 60)}%;--y:${15 + (h % 30)}%`;
+}
+function titleLines(title) {
+  const lines = [];
+  for (const word of title.split(' - ')[0].split(/\s+/)) {
+    const last = lines[lines.length - 1];
+    if (last && (last + ' ' + word).length <= 9) lines[lines.length - 1] = last + ' ' + word;
+    else lines.push(word);
+  }
+  return lines;
+}
+function posterFont(lines) {
+  const longest = Math.max(...lines.map(l => l.length));
+  return `${Math.min(21, 190 / longest, 95 / lines.length).toFixed(1)}cqw`;
+}
+
+/* ---------- Pieces ---------- */
+const poster = f => f.poster
+  ? `<div class="poster"><img src="${esc(f.poster)}" alt="" loading="lazy"></div>`
+  : `<div class="poster" style="${artStyle(f)};--fs:${posterFont(titleLines(f.title))}"><span class="pt">${titleLines(f.title).map(esc).join('<br>')}</span>${f.director ? `<span class="pc">${esc(f.director)}</span>` : ''}</div>`;
+function backdrop(f) {
+  if (f.backdrop && f.poster) return `<picture><source media="(min-width:700px)" srcset="${esc(f.backdrop)}"><img src="${esc(f.poster)}" alt=""></picture>`;
+  if (f.backdrop || f.poster) return `<img src="${esc(f.backdrop || f.poster)}" alt="">`;
+  return `<div class="poster" style="${artStyle(f)}"></div>`;
+}
+const trailerBtn = f => f.trailer ? `<a class="btn primary" href="${trailerUrl(f)}" target="_blank" rel="noopener">${ICON.play}Watch trailer</a>` : '';
+const listBtn = f => getList().includes(f.id)
+  ? `<button class="btn on" data-list="${f.id}">${ICON.check}In my list</button>`
+  : `<button class="btn" data-list="${f.id}">${ICON.plus}My list</button>`;
+const ticketLink = (s, cls, inner) => s.ticketUrl ? `<a class="${cls}" href="${esc(s.ticketUrl)}" target="_blank" rel="noopener">${inner}</a>` : '';
+const card = ({ film, shows }) => `<button class="card" data-film="${film.id}" aria-label="${esc(film.title)}">${poster(film)}<span class="when">${dayLabel(shows[0].date)} ${shows[0].time}</span></button>`;
+
+/* ---------- My list (stored on this phone) ---------- */
+const LIST_KEY = 'ovb-list';
+function getList() { try { return JSON.parse(localStorage.getItem(LIST_KEY)) || []; } catch { return []; } }
+function setList(ids) { try { localStorage.setItem(LIST_KEY, JSON.stringify(ids)); } catch {} }
+function toggleList(id) {
+  const list = getList();
+  setList(list.includes(id) ? list.filter(x => x !== id) : [...list, id]);
+  render();
+  if (current) renderSheet();
+}
+
+/* ---------- Filters ---------- */
+let state = { day: 'all', format: 'all', cinema: 'all' };
+const upcoming = s => s.date > today() || (s.date === today() && s.time > nowHM());
+const matches = s => upcoming(s)
+  && (state.day === 'all' || s.date === state.day)
+  && (state.format === 'all' || s.format === state.format)
+  && (state.cinema === 'all' || s.cinema === state.cinema);
+
+function visibleFilms() {
+  return DATA.films
+    .map(film => ({ film, shows: film.screenings.filter(matches).sort(byTime) }))
+    .filter(v => v.shows.length)
+    .sort((a, b) => byTime(a.shows[0], b.shows[0]));
+}
+
+/* ---------- Render ---------- */
+function renderHero(top) {
+  if (!top) { $('#hero').innerHTML = ''; $('#hero').style.minHeight = '120px'; return; }
+  $('#hero').style.minHeight = '';
+  const { film, shows } = top;
+  const s = shows[0];
+  const stubInner = `<span class="stub-time">${s.time}</span><span class="stub-info"><b>${dayLabel(s.date)}</b>${esc(cinemaName(s.cinema))}<span class="fmt">${s.format}</span></span>`;
+  $('#hero').innerHTML = `
+    <div class="art" data-film="${film.id}">${backdrop(film)}</div>
+    <div class="hero-body">
+      <h1 class="hero-title" style="--size:${titleSize(film)}"><button data-film="${film.id}">${esc(film.title)}</button></h1>
+      <p class="genres">${film.genres.map(esc).join(', ')}</p>
+      <div class="actions">${trailerBtn(film)}${listBtn(film)}</div>
+      ${s.ticketUrl ? ticketLink(s, 'stub', stubInner) : `<div class="stub">${stubInner}</div>`}
+    </div>`;
+}
+
+function renderFilters() {
+  const days = [{ key: 'all', label: 'All' }].concat(
+    Array.from({ length: 7 }, (_, i) => ({ key: dayFromToday(i), label: dayLabel(dayFromToday(i)) })));
+  $('#days').innerHTML = days.map(d => `<button class="chip" data-day="${d.key}" aria-pressed="${state.day === d.key}">${d.label}</button>`).join('');
+  $('#formats').innerHTML = ['all', 'OV', 'OmU', 'OmeU']
+    .map(f => `<button class="seg" data-format="${f}" aria-pressed="${state.format === f}">${f === 'all' ? 'Any' : f}</button>`).join('');
+}
+
+function renderRows(visible) {
+  if (!visible.length) {
+    $('#rows').innerHTML = `<div class="empty"><p>No English screenings match these filters.</p><button class="btn" data-reset>Show everything</button></div>`;
+    return;
+  }
+  const list = getList();
+  const rows = [];
+  const mine = visible.filter(v => list.includes(v.film.id));
+  if (mine.length) rows.push(['My list', mine]);
+  rows.push([state.day === 'all' ? 'Coming up in English' : `Playing ${dayLabel(state.day).replace(/^(Today|Tomorrow)$/, m => m.toLowerCase())}`, visible]);
+  if (state.cinema === 'all') {
+    const small = visible
+      .map(v => ({ film: v.film, shows: v.shows.filter(s => ARTHOUSE.has(s.cinema)) }))
+      .filter(v => v.shows.length);
+    if (small.length) rows.push(['In the small cinemas', small]);
+  }
+  $('#rows').innerHTML = rows.map(([title, items]) =>
+    `<section class="row"><h2>${esc(title)}</h2><div class="scroller">${items.map(card).join('')}</div></section>`).join('');
+}
+
+function render() {
+  const visible = visibleFilms();
+  renderHero(visible[0]);
+  renderFilters();
+  renderRows(visible);
+}
+
+/* ---------- Film sheet ---------- */
+let current = null;
+const showRow = (f, s) => `
+  <div class="show">
+    <span class="show-time">${s.time}</span>
+    <span class="show-where">${esc(cinemaName(s.cinema))}<span class="fmt">${s.format}</span></span>
+    ${ticketLink(s, 'pill', 'Tickets') || '<span></span>'}
+    <button class="bell" data-remind="${f.id}|${s.date}|${s.time}|${s.cinema}" aria-label="Remind me">${ICON.bell}</button>
+  </div>`;
+
+function renderSheet() {
+  const f = filmById(current);
+  const groups = {};
+  f.screenings.filter(upcoming).sort(byTime).forEach(s => (groups[s.date] ||= []).push(s));
+  const days = Object.entries(groups);
+  $('#sheet-scroll').innerHTML = `
+    <div class="art">${backdrop(f)}</div>
+    <div class="sheet-body">
+      <h2 class="sheet-title" style="--size:${titleSize(f)}">${esc(f.title)}</h2>
+      <p class="meta">${f.year ? `<span>${f.year}</span>` : ''}${f.runtime ? `<span>${Math.floor(f.runtime / 60)}h ${f.runtime % 60}m</span>` : ''}<span>${f.genres.map(esc).join(', ')}</span></p>
+      <div class="actions">${trailerBtn(f)}${listBtn(f)}</div>
+      ${f.synopsis ? `<p class="syn">${esc(f.synopsis)}</p>` : ''}
+      <p class="credits">${f.director ? `<span>Director</span>${esc(f.director)}<br>` : ''}${f.cast.length ? `<span>Cast</span>${f.cast.map(esc).join(', ')}` : ''}</p>
+      <h3>English screenings</h3>
+      ${days.length
+        ? days.map(([date, shows]) => `<div class="day"><h4>${dayLabel(date)}</h4>${shows.map(s => showRow(f, s)).join('')}</div>`).join('')
+        : '<p class="muted">No upcoming English screenings right now.</p>'}
+    </div>`;
+}
+
+function openFilm(id) {
+  current = id;
+  renderSheet();
+  $('#sheet-scroll').scrollTop = 0;
+  $('#sheet').hidden = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => $('#sheet').classList.add('open')));
+  document.body.style.overflow = 'hidden';
+  if (location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+}
+function closeSheet() {
+  current = null;
+  $('#sheet').classList.remove('open');
+  document.body.style.overflow = '';
+  history.replaceState(null, '', location.pathname);
+  setTimeout(() => { if (!current) $('#sheet').hidden = true; }, 340);
+}
+
+/* ---------- Calendar reminder (.ics, alert 2 hours before) ---------- */
+const icsText = s => s.replace(/[\\,;]/g, m => '\\' + m);
+function remind(key) {
+  const [id, date, time, cinema] = key.split('|');
+  const f = filmById(id);
+  const s = f.screenings.find(x => x.date === date && x.time === time && x.cinema === cinema);
+  if (!s) throw new Error(`Unknown screening: ${key}`);
+  const minutes = (f.runtime ?? 120) + 20;
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+  const ics = [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//OV Bremen//EN', 'BEGIN:VEVENT',
+    `UID:${id}-${date}-${time.replace(':', '')}-${cinema}@ov-bremen`,
+    `DTSTAMP:${stamp}`,
+    `DTSTART:${date.replace(/-/g, '')}T${time.replace(':', '')}00`,
+    `DURATION:PT${minutes}M`,
+    `SUMMARY:${icsText(`${f.title} (${s.format})`)}`,
+    `LOCATION:${icsText(`${cinemaName(cinema)}, Bremen`)}`,
+    ...(s.ticketUrl ? [`URL:${s.ticketUrl}`] : []),
+    'BEGIN:VALARM', 'TRIGGER:-PT2H', 'ACTION:DISPLAY', `DESCRIPTION:${icsText(`${f.title} at ${time}`)}`, 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'
+  ].join('\r\n');
+  const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `${f.title.replace(/[^\w]+/g, '-')}-${date}.ics`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+
+/* ---------- Events ---------- */
+document.addEventListener('click', e => {
+  if (!DATA) return;
+  const t = e.target.closest('[data-list],[data-remind],[data-close],[data-reset],[data-day],[data-format],[data-film]');
+  if (!t) return;
+  const d = t.dataset;
+  if (d.list) return toggleList(d.list);
+  if (d.remind) return remind(d.remind);
+  if ('close' in d) return closeSheet();
+  if ('reset' in d) { state = { day: 'all', format: 'all', cinema: 'all' }; $('#cinema').value = 'all'; return render(); }
+  if (d.day) { state.day = d.day; return render(); }
+  if (d.format) { state.format = d.format; return render(); }
+  if (d.film) return openFilm(d.film);
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && current) closeSheet(); });
+$('#cinema').addEventListener('change', e => { state.cinema = e.target.value; render(); });
+
+/* ---------- Start ---------- */
+async function start() {
+  const res = await fetch('showtimes.json', { cache: 'no-cache' });
+  if (!res.ok) throw new Error(`Could not load showtimes.json (${res.status})`);
+  DATA = await res.json();
+  $('#updated').textContent = 'Updated ' + new Date(DATA.updated).toLocaleString('en-GB', { timeZone: 'Europe/Berlin', weekday: 'short', hour: '2-digit', minute: '2-digit' });
+  $('#cinema').innerHTML = `<option value="all">All Bremen cinemas</option>` +
+    Object.entries(DATA.cinemas).map(([id, name]) => `<option value="${id}">${esc(name)}</option>`).join('');
+  render();
+  const id = location.hash.slice(1);
+  if (id && DATA.films.some(f => f.id === id)) openFilm(id);
+}
+start().catch(err => {
+  $('#rows').innerHTML = `<p class="status">${esc(err.message)}. The daily update may not have run yet.</p>`;
+  throw err;
+});
+</script>
+</body>
+</html>
