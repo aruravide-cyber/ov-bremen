@@ -46,7 +46,7 @@ interface FsMovie {
 interface FsResponse {
   error: boolean;
   results: { movie: FsMovie | null; showtimes: Record<string, FsShowtime[]> }[];
-  pagination: { page: number; totalPages: number };
+  pagination: { page: number | string; totalPages: number };
 }
 
 interface Screening { date: string; time: string; cinema: string; format: Format; ticketUrl: string | null }
@@ -107,7 +107,7 @@ async function fetchFilmstartsPage(cinema: string, date: string, page: number): 
   if (!res.ok) throw new Error(`Filmstarts ${res.status} for ${url}`);
   const body = (await res.json()) as FsResponse;
   if (body.error) throw new Error(`Filmstarts returned an error for ${url}`);
-  if (body.pagination.page !== page) throw new Error(`Filmstarts gave page ${body.pagination.page}, expected ${page}, for ${url}`);
+  if (Number(body.pagination.page) !== page) throw new Error(`Filmstarts gave page ${body.pagination.page}, expected ${page}, for ${url}`);
   return body;
 }
 
