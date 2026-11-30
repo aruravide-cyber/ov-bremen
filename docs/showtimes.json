@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T06:07:48.965Z",
+ "updated": "2026-11-30T14:26:31.356Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -72,13 +72,6 @@
     },
     {
      "date": "2026-11-30",
-     "time": "20:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001611/39819"
-    },
-    {
-     "date": "2026-11-30",
      "time": "20:30",
      "cinema": "A1625",
      "format": "OmU",
@@ -92,99 +85,11 @@
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46342"
     },
     {
-     "date": "2026-12-01",
-     "time": "19:45",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001611/39834"
-    }
-   ]
-  },
-  {
-   "id": "1000004528",
-   "title": "The Hunger Games: Sunrise On The Reaping",
-   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
-   "year": 2026,
-   "runtime": 158,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Science fiction"
-   ],
-   "director": "Francis Lawrence",
-   "cast": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-   "trailer": "Dr060OLTodE",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39844"
-    },
-    {
-     "date": "2026-11-30",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/09B61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-11-30",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39794"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39855"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A2B61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39810"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39856"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7FA61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39813"
+     "date": "2026-12-09",
+     "time": "14:45",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
     }
    ]
   },
@@ -214,6 +119,13 @@
      "cinema": "A1625",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004265/the-only-living-pickpocket-in-new-york"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "12:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004322/the-only-living-pickpocket-in-new-york"
     }
    ]
   },
@@ -290,6 +202,73 @@
      "cinema": "A1625",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004220/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004309/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "17:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004296/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "20:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004310/wild-horse-nine"
+    }
+   ]
+  },
+  {
+   "id": "1000004528",
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
+   "year": 2026,
+   "runtime": 158,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science fiction"
+   ],
+   "director": "Francis Lawrence",
+   "cast": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace"
+   ],
+   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+   "trailer": "Dr060OLTodE",
+   "screenings": [
+    {
+     "date": "2026-11-30",
+     "time": "19:40",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/09B61C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "19:40",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A2B61C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "19:40",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7FA61C00023FWBXJYB"
     }
    ]
   },
@@ -427,34 +406,115 @@
    ]
   },
   {
-   "id": "296439",
-   "title": "Wildwood",
-   "germanTitle": "Wildwood",
-   "year": 2027,
-   "runtime": 131,
+   "id": "1000051707",
+   "title": "You Can See Everything",
+   "germanTitle": "You Can See Everything",
+   "year": 2026,
+   "runtime": 174,
    "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy",
-    "Family"
+    "Documentary"
    ],
-   "director": "Travis Knight",
+   "director": "Nathan Fielder",
    "cast": [
-    "Peyton Elizabeth Lee",
-    "Jacob Tremblay",
-    "Mahershala Ali"
+    "Elizabeth Holmes (II)",
+    "Nathan Fielder",
+    "Lance Oppenheim"
    ],
-   "synopsis": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-   "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-   "trailer": "bJQGtSeLPII",
+   "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "trailer": "IEx8D1Wb__U",
    "screenings": [
     {
-     "date": "2026-12-01",
-     "time": "19:40",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001671/39854"
+     "date": "2026-12-03",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004283/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004276/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-04",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004284/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-04",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004277/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004285/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004278/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "13:30",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001461/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004279/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004287/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004288/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004281/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004289/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004282/you-can-see-everything"
     }
    ]
   },
@@ -578,6 +638,42 @@
      "cinema": "A0376",
      "format": "OmU",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=36466"
+    }
+   ]
+  },
+  {
+   "id": "1000021740",
+   "title": "Behemoth!",
+   "germanTitle": "Behemoth! Stücke eines Lebens",
+   "year": 2026,
+   "runtime": 127,
+   "genres": [
+    "Drama"
+   ],
+   "director": "Tony Gilroy",
+   "cast": [
+    "Pedro Pascal",
+    "Will Arnett",
+    "Eva Victor"
+   ],
+   "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "trailer": "I6tMFYT9s7E",
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "12:15",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004321/behemoth-stuecke-eines-lebens"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "20:00",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
     }
    ]
   },
