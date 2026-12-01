@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:26:31.356Z",
+ "updated": "2026-12-01T07:10:41.272Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -12,123 +12,6 @@
   "A1378": "City-Filmtheater"
  },
  "films": [
-  {
-   "id": "1000026622",
-   "title": "Sense and Sensibility",
-   "germanTitle": "Sinn und Sinnlichkeit",
-   "year": 2026,
-   "runtime": 132,
-   "genres": [
-    "Drama",
-    "Romance",
-    "Historical"
-   ],
-   "director": "Georgia Oakley",
-   "cast": [
-    "Daisy Edgar-Jones",
-    "Esmé Creed-Miles",
-    "Caitriona Balfe"
-   ],
-   "synopsis": "A charming, witty, and deeply relatable story of love and sisterhood.",
-   "poster": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-   "trailer": "OFLyW0lxFU0",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "12:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004271/sinn-und-sinnlichkeit"
-    }
-   ]
-  },
-  {
-   "id": "1000002678",
-   "title": "I Play Rocky",
-   "germanTitle": "I Play Rocky",
-   "year": 2026,
-   "runtime": 128,
-   "genres": [
-    "Biopic"
-   ],
-   "director": "Peter Farrelly",
-   "cast": [
-    "Anthony Ippolito",
-    "Matt Dillon",
-    "AnnaSophia Robb"
-   ],
-   "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-   "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-   "trailer": "jq5oCjhQtIc",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "14:45",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004238/i-play-rocky"
-    },
-    {
-     "date": "2026-11-30",
-     "time": "20:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004252/i-play-rocky"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "16:50",
-     "cinema": "A0376",
-     "format": "OmU",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46342"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "14:45",
-     "cinema": "A0066",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
-    }
-   ]
-  },
-  {
-   "id": "1000022811",
-   "title": "The Only Living Pickpocket In New York",
-   "germanTitle": "The Only Living Pickpocket In New York",
-   "year": 2026,
-   "runtime": 89,
-   "genres": [
-    "Thriller"
-   ],
-   "director": "Noah Segan",
-   "cast": [
-    "John Turturro",
-    "Steve Buscemi",
-    "Giancarlo Esposito"
-   ],
-   "synopsis": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-   "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-   "trailer": "iXA7BmrBBxs",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "16:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004265/the-only-living-pickpocket-in-new-york"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "12:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004322/the-only-living-pickpocket-in-new-york"
-    }
-   ]
-  },
   {
    "id": "312529",
    "title": "Disney's Hexed",
@@ -154,13 +37,6 @@
    "trailer": "9ke5KSOUl-U",
    "screenings": [
     {
-     "date": "2026-11-30",
-     "time": "16:20",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46283"
-    },
-    {
      "date": "2026-12-01",
      "time": "14:35",
      "cinema": "A0376",
@@ -173,157 +49,56 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46339"
-    }
-   ]
-  },
-  {
-   "id": "298024",
-   "title": "Wild Horse Nine",
-   "germanTitle": "Wild Horse Nine",
-   "year": 2026,
-   "runtime": 118,
-   "genres": [
-    "Thriller"
-   ],
-   "director": "Martin McDonagh",
-   "cast": [
-    "Sam Rockwell",
-    "John Malkovich",
-    "Steve Buscemi"
-   ],
-   "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-   "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-   "trailer": "kqxuamKxRTo",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "17:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004220/wild-horse-nine"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004309/wild-horse-nine"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "17:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004296/wild-horse-nine"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "20:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004310/wild-horse-nine"
-    }
-   ]
-  },
-  {
-   "id": "1000004528",
-   "title": "The Hunger Games: Sunrise On The Reaping",
-   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
-   "year": 2026,
-   "runtime": 158,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Science fiction"
-   ],
-   "director": "Francis Lawrence",
-   "cast": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
-   "trailer": "Dr060OLTodE",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/09B61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A2B61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7FA61C00023FWBXJYB"
-    }
-   ]
-  },
-  {
-   "id": "1000051082",
-   "title": "NAZA",
-   "germanTitle": "NAZA",
-   "year": 2026,
-   "runtime": 81,
-   "genres": [
-    "Documentary"
-   ],
-   "director": "Yuval Abraham",
-   "cast": [
-    "Yuval Abraham"
-   ],
-   "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
-   "trailer": "40KW6knYMo4",
-   "screenings": [
-    {
-     "date": "2026-11-30",
-     "time": "20:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3670949048/naza"
-    },
-    {
-     "date": "2026-11-30",
-     "time": "20:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": "https://www.city46.de/themen-und-reihen/fokus-palaestina#film-284"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307295/naza"
     },
     {
      "date": "2026-12-05",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
+     "time": "11:00",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46639"
     },
     {
-     "date": "2026-12-12",
-     "time": "21:45",
-     "cinema": "A0696",
+     "date": "2026-12-06",
+     "time": "11:10",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
+    }
+   ]
+  },
+  {
+   "id": "1000002678",
+   "title": "I Play Rocky",
+   "germanTitle": "I Play Rocky",
+   "year": 2026,
+   "runtime": 128,
+   "genres": [
+    "Biopic"
+   ],
+   "director": "Peter Farrelly",
+   "cast": [
+    "Anthony Ippolito",
+    "Matt Dillon",
+    "AnnaSophia Robb"
+   ],
+   "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+   "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "trailer": "jq5oCjhQtIc",
+   "screenings": [
+    {
+     "date": "2026-12-01",
+     "time": "16:50",
+     "cinema": "A0376",
      "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46342"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "14:45",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
     }
    ]
   },
@@ -402,6 +177,73 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
+    }
+   ]
+  },
+  {
+   "id": "1000004528",
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
+   "year": 2026,
+   "runtime": 158,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science fiction"
+   ],
+   "director": "Francis Lawrence",
+   "cast": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace"
+   ],
+   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+   "trailer": "Dr060OLTodE",
+   "screenings": [
+    {
+     "date": "2026-12-01",
+     "time": "19:40",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A2B61C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-02",
+     "time": "19:40",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7FA61C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/E65A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
     }
    ]
   },
@@ -609,6 +451,140 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724335148/diya-blutgeld"
+    },
+    {
+     "date": "2026-12-14",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724335187/diya-blutgeld"
+    }
+   ]
+  },
+  {
+   "id": "312651",
+   "title": "Violent Night 2",
+   "germanTitle": "Violent Night 2 - Eine Tödliche Bescherung",
+   "year": 2026,
+   "runtime": 110,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "director": "Tommy Wirkola",
+   "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Jared Harris"
+   ],
+   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg",
+   "trailer": "FmM2giDwLAE",
+   "screenings": [
+    {
+     "date": "2026-12-03",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/865A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "20:30",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46651"
+    },
+    {
+     "date": "2026-12-04",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A65A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/5E4A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
+   "id": "1000051082",
+   "title": "NAZA",
+   "germanTitle": "NAZA",
+   "year": 2026,
+   "runtime": 81,
+   "genres": [
+    "Documentary"
+   ],
+   "director": "Yuval Abraham",
+   "cast": [
+    "Yuval Abraham"
+   ],
+   "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+   "trailer": "40KW6knYMo4",
+   "screenings": [
+    {
+     "date": "2026-12-04",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307295/naza"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
     }
    ]
   },
@@ -674,6 +650,107 @@
      "cinema": "A0066",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
+    }
+   ]
+  },
+  {
+   "id": "1000052644",
+   "title": "Parkway Drive: HOME - Live At The Sydney Opera",
+   "germanTitle": "Parkway Drive: HOME",
+   "year": 2026,
+   "runtime": 92,
+   "genres": [
+    "Concert"
+   ],
+   "director": "Macario De Souza",
+   "cast": [
+    "Winston McCall",
+    "Luke Kilpatrick",
+    "Jeff Ling"
+   ],
+   "synopsis": null,
+   "poster": null,
+   "backdrop": null,
+   "trailer": null,
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "17:30",
+     "cinema": "A0326",
+     "format": "OmU",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/C95A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
+   "id": "298024",
+   "title": "Wild Horse Nine",
+   "germanTitle": "Wild Horse Nine",
+   "year": 2026,
+   "runtime": 118,
+   "genres": [
+    "Thriller"
+   ],
+   "director": "Martin McDonagh",
+   "cast": [
+    "Sam Rockwell",
+    "John Malkovich",
+    "Steve Buscemi"
+   ],
+   "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "trailer": "kqxuamKxRTo",
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004309/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "17:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004296/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "20:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004310/wild-horse-nine"
+    }
+   ]
+  },
+  {
+   "id": "1000022811",
+   "title": "The Only Living Pickpocket In New York",
+   "germanTitle": "The Only Living Pickpocket In New York",
+   "year": 2026,
+   "runtime": 89,
+   "genres": [
+    "Thriller"
+   ],
+   "director": "Noah Segan",
+   "cast": [
+    "John Turturro",
+    "Steve Buscemi",
+    "Giancarlo Esposito"
+   ],
+   "synopsis": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+   "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+   "trailer": "iXA7BmrBBxs",
+   "screenings": [
+    {
+     "date": "2026-12-07",
+     "time": "12:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004322/the-only-living-pickpocket-in-new-york"
     }
    ]
   },
