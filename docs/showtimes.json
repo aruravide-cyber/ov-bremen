@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:00:03.024Z",
+ "updated": "2026-12-02T07:09:38.611Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -36,13 +36,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
    "trailer": "9ke5KSOUl-U",
    "screenings": [
-    {
-     "date": "2026-12-01",
-     "time": "14:35",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46299"
-    },
     {
      "date": "2026-12-02",
      "time": "16:20",
@@ -90,53 +83,11 @@
    "trailer": "Dr060OLTodE",
    "screenings": [
     {
-     "date": "2026-12-01",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39855"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A2B61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39810"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39856"
-    },
-    {
      "date": "2026-12-02",
      "time": "19:40",
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/7FA61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-02",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/39813"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40554"
     },
     {
      "date": "2026-12-03",
@@ -146,88 +97,11 @@
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/E65A1C00023FWBXJYB"
     },
     {
-     "date": "2026-12-03",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40459"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "19:10",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40476"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "22:20",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40456"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40548"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40453"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "22:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40525"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "16:40",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40561"
-    },
-    {
      "date": "2026-12-06",
      "time": "19:45",
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "16:20",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40552"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40457"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "16:20",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40556"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40462"
     },
     {
      "date": "2026-12-08",
@@ -242,159 +116,6 @@
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
-   "id": "1000002678",
-   "title": "I Play Rocky",
-   "germanTitle": "I Play Rocky",
-   "year": 2026,
-   "runtime": 128,
-   "genres": [
-    "Biopic"
-   ],
-   "director": "Peter Farrelly",
-   "cast": [
-    "Anthony Ippolito",
-    "Matt Dillon",
-    "AnnaSophia Robb"
-   ],
-   "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-   "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-   "trailer": "jq5oCjhQtIc",
-   "screenings": [
-    {
-     "date": "2026-12-01",
-     "time": "16:50",
-     "cinema": "A0376",
-     "format": "OmU",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46342"
-    },
-    {
-     "date": "2026-12-01",
-     "time": "19:45",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001611/39834"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "14:45",
-     "cinema": "A0066",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
-    }
-   ]
-  },
-  {
-   "id": "1000013657",
-   "title": "I Am Martin Parr",
-   "germanTitle": "I Am Martin Parr",
-   "year": 2026,
-   "runtime": 69,
-   "genres": [
-    "Documentary"
-   ],
-   "director": "Lee Shulman",
-   "cast": [
-    "Martin Parr",
-    "Suzie Mitchell Parr",
-    "Charlotte King"
-   ],
-   "synopsis": "Since the 1970s‚ Martin Parr has fearlessly held out his unique photographic mirror and given us some of the most extraordinary and unique visual clichés of modern times. Sometimes serious‚ often absurd but always playful‚ his insightful and often acrid commentary on consumer society has always been a subject of controversy and discussion.",
-   "poster": "https://image.tmdb.org/t/p/w500/j91RP4cStadueVcVhWQEfNvetvS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
-   "trailer": "AKEFfxXxbvk",
-   "screenings": [
-    {
-     "date": "2026-12-01",
-     "time": "17:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3700932656/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609132/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609274/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609174/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609319/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "15:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721610802/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
-    }
-   ]
-  },
-  {
-   "id": "296439",
-   "title": "Wildwood",
-   "germanTitle": "Wildwood",
-   "year": 2027,
-   "runtime": 131,
-   "genres": [
-    "Animation",
-    "Adventure",
-    "Fantasy",
-    "Family"
-   ],
-   "director": "Travis Knight",
-   "cast": [
-    "Peyton Elizabeth Lee",
-    "Jacob Tremblay",
-    "Mahershala Ali"
-   ],
-   "synopsis": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-   "poster": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-   "trailer": "bJQGtSeLPII",
-   "screenings": [
-    {
-     "date": "2026-12-01",
-     "time": "19:40",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001671/39854"
     }
    ]
   },
@@ -609,13 +330,140 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724335187/diya-blutgeld"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724334714/diya-blutgeld"
+    }
+   ]
+  },
+  {
+   "id": "1000013657",
+   "title": "I Am Martin Parr",
+   "germanTitle": "I Am Martin Parr",
+   "year": 2026,
+   "runtime": 69,
+   "genres": [
+    "Documentary"
+   ],
+   "director": "Lee Shulman",
+   "cast": [
+    "Martin Parr",
+    "Suzie Mitchell Parr",
+    "Charlotte King"
+   ],
+   "synopsis": "Since the 1970s‚ Martin Parr has fearlessly held out his unique photographic mirror and given us some of the most extraordinary and unique visual clichés of modern times. Sometimes serious‚ often absurd but always playful‚ his insightful and often acrid commentary on consumer society has always been a subject of controversy and discussion.",
+   "poster": "https://image.tmdb.org/t/p/w500/j91RP4cStadueVcVhWQEfNvetvS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
+   "trailer": "AKEFfxXxbvk",
+   "screenings": [
+    {
+     "date": "2026-12-03",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609132/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-03",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-04",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609274/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-04",
+     "time": "20:30",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-05",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609174/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609319/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-08",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "20:30",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721610802/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
   {
    "id": "312651",
    "title": "Violent Night 2",
-   "germanTitle": "Violent Night 2 - Eine Tödliche Bescherung",
+   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
    "year": 2026,
    "runtime": 110,
    "genres": [
@@ -629,7 +477,7 @@
     "Jared Harris"
    ],
    "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
    "trailer": "FmM2giDwLAE",
    "screenings": [
@@ -639,13 +487,6 @@
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/865A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "20:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001677/40508"
     },
     {
      "date": "2026-12-03",
@@ -674,13 +515,6 @@
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:50",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001677/40517"
     },
     {
      "date": "2026-12-06",
@@ -738,6 +572,13 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307295/naza"
     },
     {
+     "date": "2026-12-04",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
      "date": "2026-12-05",
      "time": "21:45",
      "cinema": "A0696",
@@ -745,43 +586,25 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
     },
     {
+     "date": "2026-12-05",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
      "date": "2026-12-12",
      "time": "21:45",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
-    }
-   ]
-  },
-  {
-   "id": "287126",
-   "title": "Napoleon",
-   "germanTitle": "Napoleon",
-   "year": 2023,
-   "runtime": 158,
-   "genres": [
-    "Biopic",
-    "Historical",
-    "Adventure",
-    "Warmovie"
-   ],
-   "director": "Ridley Scott",
-   "cast": [
-    "Joaquin Phoenix",
-    "Vanessa Kirby",
-    "Tahar Rahim"
-   ],
-   "synopsis": "An epic that details the checkered rise and fall of French Emperor Napoleon Bonaparte and his relentless journey to power through the prism of his addictive, volatile relationship with his wife, Josephine.",
-   "poster": "https://image.tmdb.org/t/p/w500/ytFOXyghxLzAM4KZyazDdEkM66q.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/33pMXav77ICRnceEBLhL8lXTywv.jpg",
-   "trailer": "KPr42qEdhnU",
-   "screenings": [
+    },
     {
-     "date": "2026-12-05",
-     "time": "12:00",
-     "cinema": "A0274",
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A1378",
      "format": "OmU",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001797/40498"
+     "ticketUrl": null
     }
    ]
   },
@@ -979,6 +802,124 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3602671265/on-the-go-fsk-folgt"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    }
+   ]
+  },
+  {
+   "id": "1000002678",
+   "title": "I Play Rocky",
+   "germanTitle": "I Play Rocky",
+   "year": 2027,
+   "runtime": 128,
+   "genres": [
+    "Biopic"
+   ],
+   "director": "Peter Farrelly",
+   "cast": [
+    "Anthony Ippolito",
+    "Matt Dillon",
+    "AnnaSophia Robb"
+   ],
+   "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+   "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+   "trailer": "jq5oCjhQtIc",
+   "screenings": [
+    {
+     "date": "2026-12-09",
+     "time": "14:45",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
+    }
+   ]
+  },
+  {
+   "id": "324508",
+   "title": "Dune: Part Three",
+   "germanTitle": "Dune 3",
+   "year": 2026,
+   "runtime": 150,
+   "genres": [
+    "Science fiction",
+    "Adventure",
+    "Action"
+   ],
+   "director": "Denis Villeneuve",
+   "cast": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa"
+   ],
+   "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+   "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "trailer": "uJqaGLmZpGo",
+   "screenings": [
+    {
+     "date": "2026-12-15",
+     "time": "19:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3003533/dune-part-three"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/6934FB00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "19:45",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=42384"
+    }
+   ]
+  },
+  {
+   "id": "269068",
+   "title": "Avengers: Doomsday",
+   "germanTitle": "Avengers 5: Doomsday",
+   "year": 2026,
+   "runtime": 151,
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "director": "Joe Russo",
+   "cast": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth"
+   ],
+   "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+   "trailer": "Wb8Tq_HD4E8",
+   "screenings": [
+    {
+     "date": "2026-12-16",
+     "time": "00:05",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/F1031C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "00:05",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46368"
     }
    ]
   }
