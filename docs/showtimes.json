@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:09:38.611Z",
+ "updated": "2026-12-02T15:14:13.911Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -846,7 +846,7 @@
    "title": "Dune: Part Three",
    "germanTitle": "Dune 3",
    "year": 2026,
-   "runtime": 150,
+   "runtime": 151,
    "genres": [
     "Science fiction",
     "Adventure",
@@ -903,8 +903,8 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
     {
