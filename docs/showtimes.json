@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:14:13.911Z",
+ "updated": "2026-12-03T07:22:06.824Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -12,113 +12,6 @@
   "A1378": "City-Filmtheater"
  },
  "films": [
-  {
-   "id": "312529",
-   "title": "Disney's Hexed",
-   "germanTitle": "Wie verhext",
-   "year": 2026,
-   "runtime": 106,
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy",
-    "Adventure",
-    "Comedy"
-   ],
-   "director": "Fawn Veerasunthorn",
-   "cast": [
-    "Hailee Steinfeld",
-    "Rashida Jones",
-    "Jodie Foster"
-   ],
-   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-   "trailer": "9ke5KSOUl-U",
-   "screenings": [
-    {
-     "date": "2026-12-02",
-     "time": "16:20",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46339"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:00",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46639"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "11:10",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
-    }
-   ]
-  },
-  {
-   "id": "1000004528",
-   "title": "The Hunger Games: Sunrise On The Reaping",
-   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
-   "year": 2026,
-   "runtime": 158,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Science fiction"
-   ],
-   "director": "Francis Lawrence",
-   "cast": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-   "trailer": "Dr060OLTodE",
-   "screenings": [
-    {
-     "date": "2026-12-02",
-     "time": "19:40",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7FA61C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/E65A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
-    }
-   ]
-  },
   {
    "id": "1000051707",
    "title": "You Can See Everything",
@@ -337,6 +230,20 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724334714/diya-blutgeld"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "15:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724334653/diya-blutgeld"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724334687/diya-blutgeld"
     }
    ]
   },
@@ -547,6 +454,59 @@
    ]
   },
   {
+   "id": "1000004528",
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
+   "year": 2026,
+   "runtime": 158,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science fiction"
+   ],
+   "director": "Francis Lawrence",
+   "cast": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace"
+   ],
+   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+   "trailer": "Dr060OLTodE",
+   "screenings": [
+    {
+     "date": "2026-12-03",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/E65A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
    "id": "1000051082",
    "title": "NAZA",
    "germanTitle": "NAZA",
@@ -605,6 +565,46 @@
      "cinema": "A1378",
      "format": "OmU",
      "ticketUrl": null
+    }
+   ]
+  },
+  {
+   "id": "312529",
+   "title": "Disney's Hexed",
+   "germanTitle": "Wie verhext",
+   "year": 2026,
+   "runtime": 106,
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure",
+    "Comedy"
+   ],
+   "director": "Fawn Veerasunthorn",
+   "cast": [
+    "Hailee Steinfeld",
+    "Rashida Jones",
+    "Jodie Foster"
+   ],
+   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+   "trailer": "9ke5KSOUl-U",
+   "screenings": [
+    {
+     "date": "2026-12-05",
+     "time": "11:00",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46639"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:10",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
     }
    ]
   },
@@ -883,6 +883,20 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=42384"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/71C60C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "20:00",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43467"
     }
    ]
   },
@@ -903,7 +917,7 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
@@ -917,9 +931,37 @@
     {
      "date": "2026-12-16",
      "time": "00:05",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/F1031C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "00:05",
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46368"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "00:05",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46368"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "19:20",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43436"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "19:25",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/1BCAFB00023FWBXJYB"
     }
    ]
   }
