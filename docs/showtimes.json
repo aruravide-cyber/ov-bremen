@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:22:06.824Z",
+ "updated": "2026-12-03T15:20:45.581Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -275,25 +275,11 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609132/i-am-martin-parr"
     },
     {
-     "date": "2026-12-03",
-     "time": "18:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
      "date": "2026-12-04",
      "time": "20:30",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609274/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "20:30",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
     },
     {
      "date": "2026-12-05",
@@ -303,13 +289,6 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609174/i-am-martin-parr"
     },
     {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
      "date": "2026-12-06",
      "time": "20:30",
      "cinema": "A0696",
@@ -317,25 +296,11 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609319/i-am-martin-parr"
     },
     {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
      "date": "2026-12-08",
      "time": "20:30",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "20:30",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
     },
     {
      "date": "2026-12-09",
@@ -346,24 +311,10 @@
     },
     {
      "date": "2026-12-09",
-     "time": "15:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
-     "date": "2026-12-09",
      "time": "18:00",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "18:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
     }
    ]
   },
@@ -532,13 +483,6 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307295/naza"
     },
     {
-     "date": "2026-12-04",
-     "time": "21:45",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
      "date": "2026-12-05",
      "time": "21:45",
      "cinema": "A0696",
@@ -546,25 +490,11 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
     },
     {
-     "date": "2026-12-05",
-     "time": "21:45",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
      "date": "2026-12-12",
      "time": "21:45",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "21:45",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
     }
    ]
   },
@@ -802,13 +732,6 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3602671265/on-the-go-fsk-folgt"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "18:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
     }
    ]
   },
