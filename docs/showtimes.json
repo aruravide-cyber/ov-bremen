@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:56:11.435Z",
+ "updated": "2026-12-04T14:12:13.776Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -600,7 +600,7 @@
    ],
    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
    "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
    "trailer": "Dr060OLTodE",
    "screenings": [
     {
@@ -781,13 +781,6 @@
     },
     {
      "date": "2026-12-17",
-     "time": "19:15",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37622"
-    },
-    {
-     "date": "2026-12-17",
      "time": "20:30",
      "cinema": "A0376",
      "format": "OV",
@@ -864,13 +857,6 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43059"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "19:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35421"
     },
     {
      "date": "2026-12-17",
