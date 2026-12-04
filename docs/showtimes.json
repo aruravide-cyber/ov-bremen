@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:20:45.581Z",
+ "updated": "2026-12-04T05:56:11.435Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -32,20 +32,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
    "trailer": "IEx8D1Wb__U",
    "screenings": [
-    {
-     "date": "2026-12-03",
-     "time": "15:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004283/you-can-see-everything"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004276/you-can-see-everything"
-    },
     {
      "date": "2026-12-04",
      "time": "15:00",
@@ -126,6 +112,78 @@
    ]
   },
   {
+   "id": "312651",
+   "title": "Violent Night 2",
+   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
+   "year": 2026,
+   "runtime": 110,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "director": "Tommy Wirkola",
+   "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Jared Harris"
+   ],
+   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "trailer": "FmM2giDwLAE",
+   "screenings": [
+    {
+     "date": "2026-12-04",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A65A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/5E4A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
    "id": "312511",
    "title": "Moana 2",
    "germanTitle": "Vaiana 2",
@@ -147,13 +205,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
    "trailer": "JdSl4RMNtGE",
    "screenings": [
-    {
-     "date": "2026-12-03",
-     "time": "17:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307765/diya-blutgeld"
-    },
     {
      "date": "2026-12-04",
      "time": "20:00",
@@ -268,13 +319,6 @@
    "trailer": "AKEFfxXxbvk",
    "screenings": [
     {
-     "date": "2026-12-03",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609132/i-am-martin-parr"
-    },
-    {
      "date": "2026-12-04",
      "time": "20:30",
      "cinema": "A0696",
@@ -319,145 +363,6 @@
    ]
   },
   {
-   "id": "312651",
-   "title": "Violent Night 2",
-   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
-   "year": 2026,
-   "runtime": 110,
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "director": "Tommy Wirkola",
-   "cast": [
-    "David Harbour",
-    "Kristen Bell",
-    "Jared Harris"
-   ],
-   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
-   "trailer": "FmM2giDwLAE",
-   "screenings": [
-    {
-     "date": "2026-12-03",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/865A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-03",
-     "time": "20:30",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46651"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A65A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/5E4A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
-   "id": "1000004528",
-   "title": "The Hunger Games: Sunrise On The Reaping",
-   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
-   "year": 2026,
-   "runtime": 158,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Science fiction"
-   ],
-   "director": "Francis Lawrence",
-   "cast": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
-   "trailer": "Dr060OLTodE",
-   "screenings": [
-    {
-     "date": "2026-12-03",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/E65A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
    "id": "1000051082",
    "title": "NAZA",
    "germanTitle": "NAZA",
@@ -472,7 +377,7 @@
    ],
    "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
    "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
    "trailer": "40KW6knYMo4",
    "screenings": [
     {
@@ -676,6 +581,52 @@
    ]
   },
   {
+   "id": "1000004528",
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
+   "year": 2026,
+   "runtime": 158,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science fiction"
+   ],
+   "director": "Francis Lawrence",
+   "cast": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace"
+   ],
+   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oRsu3HqtGOQlPZIIT0XLYGf0Z60.jpg",
+   "trailer": "Dr060OLTodE",
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
    "id": "1000022811",
    "title": "The Only Living Pickpocket In New York",
    "germanTitle": "The Only Living Pickpocket In New York",
@@ -820,6 +771,27 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43467"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/75380C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:15",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37622"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "20:30",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43058"
     }
    ]
   },
@@ -840,7 +812,7 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
@@ -885,6 +857,34 @@
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/1BCAFB00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "16:45",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43059"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35421"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/65580C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:20",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43057"
     }
    ]
   }
