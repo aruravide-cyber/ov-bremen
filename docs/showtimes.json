@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:55:42.310Z",
+ "updated": "2026-12-05T14:01:37.529Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -134,6 +134,122 @@
      "cinema": "A1625",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004282/you-can-see-everything"
+    }
+   ]
+  },
+  {
+   "id": "1000004528",
+   "title": "The Hunger Games: Sunrise On The Reaping",
+   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
+   "year": 2026,
+   "runtime": 158,
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama",
+    "Science fiction"
+   ],
+   "director": "Francis Lawrence",
+   "cast": [
+    "Joseph Zada",
+    "Whitney Peak",
+    "Mckenna Grace"
+   ],
+   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "trailer": "Dr060OLTodE",
+   "screenings": [
+    {
+     "date": "2026-12-05",
+     "time": "16:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40548"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "20:30",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40453"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "22:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40525"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "16:40",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40561"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "16:10",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40552"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:30",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40457"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "16:20",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40556"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40462"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "16:20",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40544"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40450"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:45",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
     }
    ]
   },
@@ -403,6 +519,13 @@
     },
     {
      "date": "2026-12-06",
+     "time": "19:50",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001677/40517"
+    },
+    {
+     "date": "2026-12-06",
      "time": "20:30",
      "cinema": "A0376",
      "format": "OV",
@@ -588,52 +711,6 @@
    ]
   },
   {
-   "id": "1000004528",
-   "title": "The Hunger Games: Sunrise On The Reaping",
-   "germanTitle": "Die Tribute von Panem - Sunrise On The Reaping",
-   "year": 2026,
-   "runtime": 158,
-   "genres": [
-    "Action",
-    "Adventure",
-    "Drama",
-    "Science fiction"
-   ],
-   "director": "Francis Lawrence",
-   "cast": [
-    "Joseph Zada",
-    "Whitney Peak",
-    "Mckenna Grace"
-   ],
-   "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-   "trailer": "Dr060OLTodE",
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7C5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/9E4A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
    "id": "1000022811",
    "title": "The Only Living Pickpocket In New York",
    "germanTitle": "The Only Living Pickpocket In New York",
@@ -754,6 +831,13 @@
     {
      "date": "2026-12-15",
      "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/32968"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "19:00",
      "cinema": "A1625",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3003533/dune-part-three"
@@ -771,6 +855,20 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=42384"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "23:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/35875"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "19:20",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/35891"
     },
     {
      "date": "2026-12-16",
@@ -792,6 +890,13 @@
      "cinema": "A0326",
      "format": "OV",
      "ticketUrl": "https://tickets.cineplex.de/checkout/408/75380C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:15",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37622"
     },
     {
      "date": "2026-12-17",
@@ -833,7 +938,7 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
@@ -867,6 +972,27 @@
     },
     {
      "date": "2026-12-16",
+     "time": "00:10",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35541"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "00:10",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35541"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35532"
+    },
+    {
+     "date": "2026-12-16",
      "time": "19:20",
      "cinema": "A0376",
      "format": "OV",
@@ -885,6 +1011,13 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43059"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35421"
     },
     {
      "date": "2026-12-17",
