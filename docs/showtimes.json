@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:12:13.776Z",
+ "updated": "2026-12-05T05:55:42.310Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -12,6 +12,46 @@
   "A1378": "City-Filmtheater"
  },
  "films": [
+  {
+   "id": "312529",
+   "title": "Disney's Hexed",
+   "germanTitle": "Wie verhext",
+   "year": 2026,
+   "runtime": 106,
+   "genres": [
+    "Animation",
+    "Family",
+    "Fantasy",
+    "Adventure",
+    "Comedy"
+   ],
+   "director": "Fawn Veerasunthorn",
+   "cast": [
+    "Hailee Steinfeld",
+    "Rashida Jones",
+    "Jodie Foster"
+   ],
+   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+   "trailer": "9ke5KSOUl-U",
+   "screenings": [
+    {
+     "date": "2026-12-05",
+     "time": "11:00",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46639"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "11:10",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
+    }
+   ]
+  },
   {
    "id": "1000051707",
    "title": "You Can See Everything",
@@ -32,20 +72,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
    "trailer": "IEx8D1Wb__U",
    "screenings": [
-    {
-     "date": "2026-12-04",
-     "time": "15:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004284/you-can-see-everything"
-    },
-    {
-     "date": "2026-12-04",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004277/you-can-see-everything"
-    },
     {
      "date": "2026-12-05",
      "time": "15:00",
@@ -112,78 +138,6 @@
    ]
   },
   {
-   "id": "312651",
-   "title": "Violent Night 2",
-   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
-   "year": 2026,
-   "runtime": 110,
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "director": "Tommy Wirkola",
-   "cast": [
-    "David Harbour",
-    "Kristen Bell",
-    "Jared Harris"
-   ],
-   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-   "trailer": "FmM2giDwLAE",
-   "screenings": [
-    {
-     "date": "2026-12-04",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/A65A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/5E4A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
    "id": "312511",
    "title": "Moana 2",
    "germanTitle": "Vaiana 2",
@@ -205,13 +159,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
    "trailer": "JdSl4RMNtGE",
    "screenings": [
-    {
-     "date": "2026-12-04",
-     "time": "20:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307746/diya-blutgeld"
-    },
     {
      "date": "2026-12-05",
      "time": "17:30",
@@ -299,151 +246,6 @@
    ]
   },
   {
-   "id": "1000013657",
-   "title": "I Am Martin Parr",
-   "germanTitle": "I Am Martin Parr",
-   "year": 2026,
-   "runtime": 69,
-   "genres": [
-    "Documentary"
-   ],
-   "director": "Lee Shulman",
-   "cast": [
-    "Martin Parr",
-    "Suzie Mitchell Parr",
-    "Charlotte King"
-   ],
-   "synopsis": "Since the 1970s‚ Martin Parr has fearlessly held out his unique photographic mirror and given us some of the most extraordinary and unique visual clichés of modern times. Sometimes serious‚ often absurd but always playful‚ his insightful and often acrid commentary on consumer society has always been a subject of controversy and discussion.",
-   "poster": "https://image.tmdb.org/t/p/w500/j91RP4cStadueVcVhWQEfNvetvS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
-   "trailer": "AKEFfxXxbvk",
-   "screenings": [
-    {
-     "date": "2026-12-04",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609274/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609174/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609319/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "15:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721610802/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
-    }
-   ]
-  },
-  {
-   "id": "1000051082",
-   "title": "NAZA",
-   "germanTitle": "NAZA",
-   "year": 2026,
-   "runtime": 81,
-   "genres": [
-    "Documentary"
-   ],
-   "director": "Yuval Abraham",
-   "cast": [
-    "Yuval Abraham"
-   ],
-   "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
-   "trailer": "40KW6knYMo4",
-   "screenings": [
-    {
-     "date": "2026-12-04",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724307295/naza"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
-    }
-   ]
-  },
-  {
-   "id": "312529",
-   "title": "Disney's Hexed",
-   "germanTitle": "Wie verhext",
-   "year": 2026,
-   "runtime": 106,
-   "genres": [
-    "Animation",
-    "Family",
-    "Fantasy",
-    "Adventure",
-    "Comedy"
-   ],
-   "director": "Fawn Veerasunthorn",
-   "cast": [
-    "Hailee Steinfeld",
-    "Rashida Jones",
-    "Jodie Foster"
-   ],
-   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-   "trailer": "9ke5KSOUl-U",
-   "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "11:00",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46639"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "11:10",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
-    }
-   ]
-  },
-  {
    "id": "1000043021",
    "title": "The Metropolitan Opera: Samson et Dalila (2026)",
    "germanTitle": "MET Opera Live im Kino: Samson et Dalila",
@@ -469,6 +271,211 @@
      "cinema": "A0376",
      "format": "OmU",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=36466"
+    }
+   ]
+  },
+  {
+   "id": "1000013657",
+   "title": "I Am Martin Parr",
+   "germanTitle": "I Am Martin Parr",
+   "year": 2026,
+   "runtime": 69,
+   "genres": [
+    "Documentary"
+   ],
+   "director": "Lee Shulman",
+   "cast": [
+    "Martin Parr",
+    "Suzie Mitchell Parr",
+    "Charlotte King"
+   ],
+   "synopsis": "Since the 1970s‚ Martin Parr has fearlessly held out his unique photographic mirror and given us some of the most extraordinary and unique visual clichés of modern times. Sometimes serious‚ often absurd but always playful‚ his insightful and often acrid commentary on consumer society has always been a subject of controversy and discussion.",
+   "poster": "https://image.tmdb.org/t/p/w500/j91RP4cStadueVcVhWQEfNvetvS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
+   "trailer": "AKEFfxXxbvk",
+   "screenings": [
+    {
+     "date": "2026-12-05",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609174/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609319/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-08",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "20:30",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721610802/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    }
+   ]
+  },
+  {
+   "id": "312651",
+   "title": "Violent Night 2",
+   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
+   "year": 2026,
+   "runtime": 110,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "director": "Tommy Wirkola",
+   "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Jared Harris"
+   ],
+   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "trailer": "FmM2giDwLAE",
+   "screenings": [
+    {
+     "date": "2026-12-05",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/5E4A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
+   "id": "1000051082",
+   "title": "NAZA",
+   "germanTitle": "NAZA",
+   "year": 2026,
+   "runtime": 81,
+   "genres": [
+    "Documentary"
+   ],
+   "director": "Yuval Abraham",
+   "cast": [
+    "Yuval Abraham"
+   ],
+   "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+   "trailer": "40KW6knYMo4",
+   "screenings": [
+    {
+     "date": "2026-12-05",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
@@ -600,7 +607,7 @@
    ],
    "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
    "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
    "trailer": "Dr060OLTodE",
    "screenings": [
     {
@@ -683,6 +690,13 @@
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3602671265/on-the-go-fsk-folgt"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
@@ -733,7 +747,7 @@
     "Jason Momoa"
    ],
    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-   "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
    "trailer": "uJqaGLmZpGo",
    "screenings": [
@@ -785,6 +799,20 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43058"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/03380C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "19:15",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/36438"
     }
    ]
   },
@@ -805,7 +833,7 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
@@ -871,6 +899,34 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43057"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "16:45",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43061"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35441"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/75580C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "19:20",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43060"
     }
    ]
   }
