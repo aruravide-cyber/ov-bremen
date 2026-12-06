@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:01:37.529Z",
+ "updated": "2026-12-06T05:54:42.741Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -37,18 +37,47 @@
    "trailer": "9ke5KSOUl-U",
    "screenings": [
     {
-     "date": "2026-12-05",
-     "time": "11:00",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46639"
-    },
-    {
      "date": "2026-12-06",
      "time": "11:10",
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
+    }
+   ]
+  },
+  {
+   "id": "1000021740",
+   "title": "Behemoth!",
+   "germanTitle": "Behemoth! Stücke eines Lebens",
+   "year": 2026,
+   "runtime": 127,
+   "genres": [
+    "Drama"
+   ],
+   "director": "Tony Gilroy",
+   "cast": [
+    "Pedro Pascal",
+    "Will Arnett",
+    "Eva Victor"
+   ],
+   "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "trailer": "I6tMFYT9s7E",
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "12:15",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004321/behemoth-stuecke-eines-lebens"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "20:00",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
     }
    ]
   },
@@ -72,20 +101,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
    "trailer": "IEx8D1Wb__U",
    "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "15:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004285/you-can-see-everything"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004278/you-can-see-everything"
-    },
     {
      "date": "2026-12-06",
      "time": "13:30",
@@ -161,27 +176,6 @@
    "trailer": "Dr060OLTodE",
    "screenings": [
     {
-     "date": "2026-12-05",
-     "time": "16:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40548"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40453"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "22:00",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40525"
-    },
-    {
      "date": "2026-12-06",
      "time": "16:40",
      "cinema": "A0274",
@@ -254,6 +248,143 @@
    ]
   },
   {
+   "id": "1000052644",
+   "title": "Parkway Drive: HOME - Live At The Sydney Opera",
+   "germanTitle": "Parkway Drive: HOME",
+   "year": 2026,
+   "runtime": 92,
+   "genres": [
+    "Concert"
+   ],
+   "director": "Macario De Souza",
+   "cast": [
+    "Winston McCall",
+    "Luke Kilpatrick",
+    "Jeff Ling"
+   ],
+   "synopsis": null,
+   "poster": null,
+   "backdrop": null,
+   "trailer": null,
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "17:30",
+     "cinema": "A0326",
+     "format": "OmU",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/C95A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
+   "id": "312651",
+   "title": "Violent Night 2",
+   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
+   "year": 2026,
+   "runtime": 110,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "director": "Tommy Wirkola",
+   "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Jared Harris"
+   ],
+   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "trailer": "FmM2giDwLAE",
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "19:50",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001677/40517"
+    },
+    {
+     "date": "2026-12-06",
+     "time": "20:30",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
+   "id": "298024",
+   "title": "Wild Horse Nine",
+   "germanTitle": "Wild Horse Nine",
+   "year": 2026,
+   "runtime": 118,
+   "genres": [
+    "Thriller"
+   ],
+   "director": "Martin McDonagh",
+   "cast": [
+    "Sam Rockwell",
+    "John Malkovich",
+    "Steve Buscemi"
+   ],
+   "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "poster": "https://image.tmdb.org/t/p/w500/n33XZt7W59bkBSPKIIRpr3LCdvw.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "trailer": "kqxuamKxRTo",
+   "screenings": [
+    {
+     "date": "2026-12-06",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004309/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "17:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004296/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-07",
+     "time": "20:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004310/wild-horse-nine"
+    }
+   ]
+  },
+  {
    "id": "312511",
    "title": "Moana 2",
    "germanTitle": "Vaiana 2",
@@ -275,13 +406,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
    "trailer": "JdSl4RMNtGE",
    "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "17:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724309260/diya-blutgeld"
-    },
     {
      "date": "2026-12-06",
      "time": "20:00",
@@ -362,35 +486,6 @@
    ]
   },
   {
-   "id": "1000043021",
-   "title": "The Metropolitan Opera: Samson et Dalila (2026)",
-   "germanTitle": "MET Opera Live im Kino: Samson et Dalila",
-   "year": 2026,
-   "runtime": 234,
-   "genres": [
-    "Opera"
-   ],
-   "director": "Darko Tresnjak",
-   "cast": [
-    "Aigul Akhmetshina",
-    "Clay Hilley",
-    "Quinn Kelsey"
-   ],
-   "synopsis": "Sacred, scandalous, and irresistibly alluring, Saint-Saëns’s spectacular take on the biblical hero of legendary strength and the seductive Philistine whose beauty overpowers him returns in the Met’s larger-than-life production. Featuring a massive orchestra and chorus and some of opera’s most spellbinding tunes, this masterpiece of French grand opera is a feast for the eyes and ears. Giacomo Sagripanti conducts an electrifying cast led by the formidable star pairing of mezzo-soprano Aigul Akhmetshina and tenor Clay Hilley, transmitted live to cinemas worldwide. This live cinema transmission is part of The Met: Live in HD series, bringing opera to movie theaters across the globe.",
-   "poster": "https://image.tmdb.org/t/p/w500/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/9zWXjk2CbXS36FWqg8mqCtqaGbv.jpg",
-   "trailer": null,
-   "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "cinema": "A0376",
-     "format": "OmU",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=36466"
-    }
-   ]
-  },
-  {
    "id": "1000013657",
    "title": "I Am Martin Parr",
    "germanTitle": "I Am Martin Parr",
@@ -410,20 +505,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
    "trailer": "AKEFfxXxbvk",
    "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609174/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "18:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
     {
      "date": "2026-12-06",
      "time": "20:30",
@@ -479,234 +560,6 @@
      "cinema": "A1378",
      "format": "OmU",
      "ticketUrl": null
-    }
-   ]
-  },
-  {
-   "id": "312651",
-   "title": "Violent Night 2",
-   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
-   "year": 2026,
-   "runtime": 110,
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "director": "Tommy Wirkola",
-   "cast": [
-    "David Harbour",
-    "Kristen Bell",
-    "Jared Harris"
-   ],
-   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-   "trailer": "FmM2giDwLAE",
-   "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/5E4A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:50",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001677/40517"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
-   "id": "1000051082",
-   "title": "NAZA",
-   "germanTitle": "NAZA",
-   "year": 2026,
-   "runtime": 81,
-   "genres": [
-    "Documentary"
-   ],
-   "director": "Yuval Abraham",
-   "cast": [
-    "Yuval Abraham"
-   ],
-   "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
-   "trailer": "40KW6knYMo4",
-   "screenings": [
-    {
-     "date": "2026-12-05",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338546/naza"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "21:45",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
-     "date": "2026-12-12",
-     "time": "21:45",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "21:45",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    }
-   ]
-  },
-  {
-   "id": "1000021740",
-   "title": "Behemoth!",
-   "germanTitle": "Behemoth! Stücke eines Lebens",
-   "year": 2026,
-   "runtime": 127,
-   "genres": [
-    "Drama"
-   ],
-   "director": "Tony Gilroy",
-   "cast": [
-    "Pedro Pascal",
-    "Will Arnett",
-    "Eva Victor"
-   ],
-   "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-   "trailer": "I6tMFYT9s7E",
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "12:15",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004321/behemoth-stuecke-eines-lebens"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "20:00",
-     "cinema": "A0066",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
-    }
-   ]
-  },
-  {
-   "id": "1000052644",
-   "title": "Parkway Drive: HOME - Live At The Sydney Opera",
-   "germanTitle": "Parkway Drive: HOME",
-   "year": 2026,
-   "runtime": 92,
-   "genres": [
-    "Concert"
-   ],
-   "director": "Macario De Souza",
-   "cast": [
-    "Winston McCall",
-    "Luke Kilpatrick",
-    "Jeff Ling"
-   ],
-   "synopsis": null,
-   "poster": null,
-   "backdrop": null,
-   "trailer": null,
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "17:30",
-     "cinema": "A0326",
-     "format": "OmU",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/C95A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
-   "id": "298024",
-   "title": "Wild Horse Nine",
-   "germanTitle": "Wild Horse Nine",
-   "year": 2026,
-   "runtime": 118,
-   "genres": [
-    "Thriller"
-   ],
-   "director": "Martin McDonagh",
-   "cast": [
-    "Sam Rockwell",
-    "John Malkovich",
-    "Steve Buscemi"
-   ],
-   "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-   "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-   "trailer": "kqxuamKxRTo",
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004309/wild-horse-nine"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "17:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004296/wild-horse-nine"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "20:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004310/wild-horse-nine"
     }
    ]
   },
@@ -793,7 +646,7 @@
     "AnnaSophia Robb"
    ],
    "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-   "poster": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
    "trailer": "jq5oCjhQtIc",
    "screenings": [
@@ -803,6 +656,54 @@
      "cinema": "A0066",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
+    }
+   ]
+  },
+  {
+   "id": "1000051082",
+   "title": "NAZA",
+   "germanTitle": "NAZA",
+   "year": 2026,
+   "runtime": 81,
+   "genres": [
+    "Documentary"
+   ],
+   "director": "Yuval Abraham",
+   "cast": [
+    "Yuval Abraham"
+   ],
+   "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+   "trailer": "40KW6knYMo4",
+   "screenings": [
+    {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-19",
+     "time": "21:45",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338150/naza"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
@@ -824,8 +725,8 @@
     "Jason Momoa"
    ],
    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-   "poster": "https://image.tmdb.org/t/p/w500/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/gknAq4pAuToh1Aq5CJfVkGQkExT.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
    "trailer": "uJqaGLmZpGo",
    "screenings": [
     {
@@ -918,6 +819,20 @@
      "cinema": "A0274",
      "format": "OV",
      "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/36438"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/E2380C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "20:20",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37628"
     }
    ]
   },
@@ -938,7 +853,7 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
@@ -1060,6 +975,34 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43060"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "16:45",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43064"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35428"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/55580C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "19:20",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43063"
     }
    ]
   }
