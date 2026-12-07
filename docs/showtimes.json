@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:05:25.729Z",
+ "updated": "2026-12-07T14:26:04.607Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -95,6 +95,62 @@
      "cinema": "A1625",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004282/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004336/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-10",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004380/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004360/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-11",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004337/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004361/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004338/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "19:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004339/you-can-see-everything"
+    },
+    {
+     "date": "2026-12-15",
+     "time": "15:00",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004363/you-can-see-everything"
     }
    ]
   },
@@ -212,6 +268,13 @@
      "cinema": "A1625",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004310/wild-horse-nine"
+    },
+    {
+     "date": "2026-12-13",
+     "time": "19:30",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004352/wild-horse-nine"
     }
    ]
   },
@@ -365,7 +428,7 @@
    ],
    "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
    "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg",
    "trailer": "FmM2giDwLAE",
    "screenings": [
     {
@@ -510,6 +573,20 @@
      "cinema": "A0066",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "11:45",
+     "cinema": "A1625",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004382/behemoth-stuecke-eines-lebens"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "14:45",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001494/behemoth-stuecke-eines-lebens"
     }
    ]
   },
@@ -663,23 +740,9 @@
     {
      "date": "2026-12-18",
      "time": "19:15",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/03380C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-18",
-     "time": "19:15",
      "cinema": "A0274",
      "format": "OV",
      "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/36438"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "19:15",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/E2380C00023FWBXJYB"
     },
     {
      "date": "2026-12-19",
@@ -687,13 +750,6 @@
      "cinema": "A0274",
      "format": "OV",
      "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37628"
-    },
-    {
-     "date": "2026-12-20",
-     "time": "19:15",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/C2380C00023FWBXJYB"
     },
     {
      "date": "2026-12-20",
@@ -721,7 +777,7 @@
     "Chris Hemsworth"
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/zHTxblqPcqRpA93ex2Hj0RdpVBs.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
@@ -846,13 +902,6 @@
     },
     {
      "date": "2026-12-18",
-     "time": "19:15",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/75580C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-18",
      "time": "19:20",
      "cinema": "A0376",
      "format": "OV",
@@ -871,13 +920,6 @@
      "cinema": "A0274",
      "format": "OV",
      "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35428"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "19:15",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/55580C00023FWBXJYB"
     },
     {
      "date": "2026-12-19",
@@ -909,17 +951,41 @@
     },
     {
      "date": "2026-12-20",
-     "time": "19:15",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/45580C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-20",
      "time": "19:20",
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43066"
+    }
+   ]
+  },
+  {
+   "id": "1000037197",
+   "title": "The Incomer",
+   "germanTitle": "Der Festländer",
+   "year": 2026,
+   "runtime": 103,
+   "genres": [
+    "Comedy",
+    "Drama",
+    "Fantasy"
+   ],
+   "director": "Louis Paxton",
+   "cast": [
+    "Domhnall Gleeson",
+    "Gayle Rankin",
+    "Grant O'Rourke"
+   ],
+   "synopsis": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+   "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
+   "trailer": "0gXMYWbppNM",
+   "screenings": [
+    {
+     "date": "2026-12-16",
+     "time": "20:00",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001480/der-festlaender"
     }
    ]
   }
