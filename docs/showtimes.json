@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:58:51.792Z",
+ "updated": "2026-12-07T06:05:25.729Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -13,71 +13,31 @@
  },
  "films": [
   {
-   "id": "312529",
-   "title": "Disney's Hexed",
-   "germanTitle": "Wie verhext",
+   "id": "1000022811",
+   "title": "The Only Living Pickpocket In New York",
+   "germanTitle": "The Only Living Pickpocket In New York",
    "year": 2026,
-   "runtime": 106,
+   "runtime": 89,
    "genres": [
-    "Animation",
-    "Family",
-    "Fantasy",
-    "Adventure",
-    "Comedy"
+    "Thriller"
    ],
-   "director": "Fawn Veerasunthorn",
+   "director": "Noah Segan",
    "cast": [
-    "Hailee Steinfeld",
-    "Rashida Jones",
-    "Jodie Foster"
+    "John Turturro",
+    "Steve Buscemi",
+    "Giancarlo Esposito"
    ],
-   "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-   "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-   "trailer": "9ke5KSOUl-U",
+   "synopsis": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+   "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+   "trailer": "iXA7BmrBBxs",
    "screenings": [
     {
-     "date": "2026-12-06",
-     "time": "11:10",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46643"
-    }
-   ]
-  },
-  {
-   "id": "1000021740",
-   "title": "Behemoth!",
-   "germanTitle": "Behemoth! Stücke eines Lebens",
-   "year": 2026,
-   "runtime": 127,
-   "genres": [
-    "Drama"
-   ],
-   "director": "Tony Gilroy",
-   "cast": [
-    "Pedro Pascal",
-    "Will Arnett",
-    "Eva Victor"
-   ],
-   "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-   "trailer": "I6tMFYT9s7E",
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "12:15",
+     "date": "2026-12-07",
+     "time": "12:30",
      "cinema": "A1625",
      "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004321/behemoth-stuecke-eines-lebens"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "20:00",
-     "cinema": "A0066",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004322/the-only-living-pickpocket-in-new-york"
     }
    ]
   },
@@ -101,20 +61,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
    "trailer": "IEx8D1Wb__U",
    "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "13:30",
-     "cinema": "A0066",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001461/you-can-see-everything"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004279/you-can-see-everything"
-    },
     {
      "date": "2026-12-07",
      "time": "15:00",
@@ -176,20 +122,6 @@
    "trailer": "Dr060OLTodE",
    "screenings": [
     {
-     "date": "2026-12-06",
-     "time": "16:40",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/40561"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:45",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/265A1C00023FWBXJYB"
-    },
-    {
      "date": "2026-12-07",
      "time": "16:10",
      "cinema": "A0274",
@@ -248,100 +180,6 @@
    ]
   },
   {
-   "id": "1000052644",
-   "title": "Parkway Drive: HOME - Live At The Sydney Opera",
-   "germanTitle": "Parkway Drive: HOME",
-   "year": 2026,
-   "runtime": 92,
-   "genres": [
-    "Concert"
-   ],
-   "director": "Macario De Souza",
-   "cast": [
-    "Winston McCall",
-    "Luke Kilpatrick",
-    "Jeff Ling"
-   ],
-   "synopsis": null,
-   "poster": null,
-   "backdrop": null,
-   "trailer": null,
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "17:30",
-     "cinema": "A0326",
-     "format": "OmU",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/C95A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
-   "id": "312651",
-   "title": "Violent Night 2",
-   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
-   "year": 2026,
-   "runtime": 110,
-   "genres": [
-    "Action",
-    "Comedy"
-   ],
-   "director": "Tommy Wirkola",
-   "cast": [
-    "David Harbour",
-    "Kristen Bell",
-    "Jared Harris"
-   ],
-   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "poster": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-   "trailer": "FmM2giDwLAE",
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/465A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "19:50",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001677/40517"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0376",
-     "format": "OV",
-     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46650"
-    },
-    {
-     "date": "2026-12-07",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "19:30",
-     "cinema": "A0326",
-     "format": "OV",
-     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
-    }
-   ]
-  },
-  {
    "id": "298024",
    "title": "Wild Horse Nine",
    "germanTitle": "Wild Horse Nine",
@@ -357,17 +195,10 @@
     "Steve Buscemi"
    ],
    "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-   "poster": "https://image.tmdb.org/t/p/w500/n33XZt7W59bkBSPKIIRpr3LCdvw.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
    "trailer": "kqxuamKxRTo",
    "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004309/wild-horse-nine"
-    },
     {
      "date": "2026-12-07",
      "time": "17:00",
@@ -406,13 +237,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
    "trailer": "JdSl4RMNtGE",
    "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "20:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724309383/diya-blutgeld"
-    },
     {
      "date": "2026-12-07",
      "time": "17:30",
@@ -486,113 +310,6 @@
    ]
   },
   {
-   "id": "1000013657",
-   "title": "I Am Martin Parr",
-   "germanTitle": "I Am Martin Parr",
-   "year": 2026,
-   "runtime": 69,
-   "genres": [
-    "Documentary"
-   ],
-   "director": "Lee Shulman",
-   "cast": [
-    "Martin Parr",
-    "Suzie Mitchell Parr",
-    "Charlotte King"
-   ],
-   "synopsis": "Since the 1970s‚ Martin Parr has fearlessly held out his unique photographic mirror and given us some of the most extraordinary and unique visual clichés of modern times. Sometimes serious‚ often absurd but always playful‚ his insightful and often acrid commentary on consumer society has always been a subject of controversy and discussion.",
-   "poster": "https://image.tmdb.org/t/p/w500/j91RP4cStadueVcVhWQEfNvetvS.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
-   "trailer": "AKEFfxXxbvk",
-   "screenings": [
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609319/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "20:30",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
-     "date": "2026-12-08",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-08",
-     "time": "20:30",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
-     "date": "2026-12-09",
-     "time": "15:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721610802/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "15:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    },
-    {
-     "date": "2026-12-09",
-     "time": "18:00",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
-    },
-    {
-     "date": "2026-12-09",
-     "time": "18:00",
-     "cinema": "A1378",
-     "format": "OmU",
-     "ticketUrl": null
-    }
-   ]
-  },
-  {
-   "id": "1000022811",
-   "title": "The Only Living Pickpocket In New York",
-   "germanTitle": "The Only Living Pickpocket In New York",
-   "year": 2026,
-   "runtime": 89,
-   "genres": [
-    "Thriller"
-   ],
-   "director": "Noah Segan",
-   "cast": [
-    "John Turturro",
-    "Steve Buscemi",
-    "Giancarlo Esposito"
-   ],
-   "synopsis": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
-   "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-   "trailer": "iXA7BmrBBxs",
-   "screenings": [
-    {
-     "date": "2026-12-07",
-     "time": "12:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004322/the-only-living-pickpocket-in-new-york"
-    }
-   ]
-  },
-  {
    "id": "317908",
    "title": "On the Go",
    "germanTitle": "On The Go",
@@ -626,7 +343,115 @@
      "time": "18:00",
      "cinema": "A1378",
      "format": "OmU",
-     "ticketUrl": null
+     "ticketUrl": "https://www.city46.de/themen-und-reihen/lunes-de-cine#film-195"
+    }
+   ]
+  },
+  {
+   "id": "312651",
+   "title": "Violent Night 2",
+   "germanTitle": "Violent Night 2 - Eine tödliche Bescherung",
+   "year": 2026,
+   "runtime": 110,
+   "genres": [
+    "Action",
+    "Comedy"
+   ],
+   "director": "Tommy Wirkola",
+   "cast": [
+    "David Harbour",
+    "Kristen Bell",
+    "Jared Harris"
+   ],
+   "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
+   "poster": "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+   "trailer": "FmM2giDwLAE",
+   "screenings": [
+    {
+     "date": "2026-12-07",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/7B5A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/195A1C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "19:30",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/2D5A1C00023FWBXJYB"
+    }
+   ]
+  },
+  {
+   "id": "1000013657",
+   "title": "I Am Martin Parr",
+   "germanTitle": "I Am Martin Parr",
+   "year": 2026,
+   "runtime": 69,
+   "genres": [
+    "Documentary"
+   ],
+   "director": "Lee Shulman",
+   "cast": [
+    "Martin Parr",
+    "Suzie Mitchell Parr",
+    "Charlotte King"
+   ],
+   "synopsis": "Since the 1970s‚ Martin Parr has fearlessly held out his unique photographic mirror and given us some of the most extraordinary and unique visual clichés of modern times. Sometimes serious‚ often absurd but always playful‚ his insightful and often acrid commentary on consumer society has always been a subject of controversy and discussion.",
+   "poster": "https://image.tmdb.org/t/p/w500/j91RP4cStadueVcVhWQEfNvetvS.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/7ImhJ3UN2HPr7s96nsDzFeUWZaF.jpg",
+   "trailer": "AKEFfxXxbvk",
+   "screenings": [
+    {
+     "date": "2026-12-08",
+     "time": "20:30",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609352/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-08",
+     "time": "20:30",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": "https://www.city46.de/themen-und-reihen/portraet#film-309"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721610802/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": "https://www.city46.de/themen-und-reihen/portraet#film-309"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A0696",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": "https://www.city46.de/themen-und-reihen/portraet#film-309"
     }
    ]
   },
@@ -646,7 +471,7 @@
     "AnnaSophia Robb"
    ],
    "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-   "poster": "https://image.tmdb.org/t/p/w500/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
    "trailer": "jq5oCjhQtIc",
    "screenings": [
@@ -656,6 +481,35 @@
      "cinema": "A0066",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001467/i-play-rocky"
+    }
+   ]
+  },
+  {
+   "id": "1000021740",
+   "title": "Behemoth!",
+   "germanTitle": "Behemoth! Stücke eines Lebens",
+   "year": 2026,
+   "runtime": 127,
+   "genres": [
+    "Drama"
+   ],
+   "director": "Tony Gilroy",
+   "cast": [
+    "Pedro Pascal",
+    "Will Arnett",
+    "Eva Victor"
+   ],
+   "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "poster": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "trailer": "I6tMFYT9s7E",
+   "screenings": [
+    {
+     "date": "2026-12-09",
+     "time": "20:00",
+     "cinema": "A0066",
+     "format": "OmU",
+     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/atlantis-filmtheater-bremen/show/1001473/behemoth-stuecke-eines-lebens"
     }
    ]
   },
@@ -689,7 +543,7 @@
      "time": "21:45",
      "cinema": "A1378",
      "format": "OmU",
-     "ticketUrl": null
+     "ticketUrl": "https://www.city46.de/themen-und-reihen/fokus-palaestina#film-284"
     },
     {
      "date": "2026-12-19",
@@ -703,7 +557,7 @@
      "time": "21:45",
      "cinema": "A1378",
      "format": "OmU",
-     "ticketUrl": null
+     "ticketUrl": "https://www.city46.de/themen-und-reihen/fokus-palaestina#film-284"
     }
    ]
   },
@@ -726,7 +580,7 @@
    ],
    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
    "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "trailer": "uJqaGLmZpGo",
    "screenings": [
     {
@@ -833,6 +687,20 @@
      "cinema": "A0274",
      "format": "OV",
      "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37628"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/C2380C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "20:20",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37632"
     }
    ]
   },
@@ -884,6 +752,20 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=46368"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "00:07",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/41246"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "00:07",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/41246"
     },
     {
      "date": "2026-12-16",
@@ -1003,6 +885,41 @@
      "cinema": "A0376",
      "format": "OV",
      "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43063"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:45",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43067"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "16:50",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/36486"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001610/35413"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:15",
+     "cinema": "A0326",
+     "format": "OV",
+     "ticketUrl": "https://tickets.cineplex.de/checkout/408/45580C00023FWBXJYB"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "19:20",
+     "cinema": "A0376",
+     "format": "OV",
+     "ticketUrl": "https://webticketing4.cinestar.de/?cinemaId=38716&movieSessionId=43066"
     }
    ]
   }
