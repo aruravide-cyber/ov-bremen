@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:36:19.345Z",
+ "updated": "2026-12-09T14:52:30.545Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -183,10 +183,24 @@
     },
     {
      "date": "2026-12-09",
+     "time": "15:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
+     "date": "2026-12-09",
      "time": "18:00",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3721609247/i-am-martin-parr"
+    },
+    {
+     "date": "2026-12-09",
+     "time": "18:00",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
@@ -516,11 +530,25 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
     },
     {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
      "date": "2026-12-19",
      "time": "21:45",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338150/naza"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
@@ -570,7 +598,7 @@
   {
    "id": "324508",
    "title": "Dune: Part Three",
-   "germanTitle": "Dune 3",
+   "germanTitle": "Dune: Part Three",
    "year": 2026,
    "runtime": 151,
    "genres": [
