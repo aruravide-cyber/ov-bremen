@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:43:25.653Z",
+ "updated": "2026-12-10T14:53:42.981Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -325,7 +325,7 @@
    ],
    "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
    "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
    "trailer": "40KW6knYMo4",
    "screenings": [
     {
@@ -336,11 +336,25 @@
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724337772/naza"
     },
     {
+     "date": "2026-12-12",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
+    },
+    {
      "date": "2026-12-19",
      "time": "21:45",
      "cinema": "A0696",
      "format": "OmU",
      "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724338150/naza"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "21:45",
+     "cinema": "A1378",
+     "format": "OmU",
+     "ticketUrl": null
     }
    ]
   },
@@ -419,7 +433,7 @@
   {
    "id": "324508",
    "title": "Dune: Part Three",
-   "germanTitle": "Dune 3",
+   "germanTitle": "Dune: Part Three",
    "year": 2026,
    "runtime": 151,
    "genres": [
