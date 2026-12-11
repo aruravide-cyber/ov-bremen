@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:53:42.981Z",
+ "updated": "2026-12-11T06:33:06.958Z",
  "cinemas": {
   "A0326": "Cineplex Cinespace",
   "A0274": "CinemaxX",
@@ -28,24 +28,10 @@
     "Lance Oppenheim"
    ],
    "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-   "poster": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
    "trailer": "IEx8D1Wb__U",
    "screenings": [
-    {
-     "date": "2026-12-10",
-     "time": "15:00",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004336/you-can-see-everything"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "19:30",
-     "cinema": "A1625",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/schauburg-kino-bremen/show/3004380/you-can-see-everything"
-    },
     {
      "date": "2026-12-11",
      "time": "15:00",
@@ -127,13 +113,6 @@
    "trailer": "D-n-lqKVr78",
    "screenings": [
     {
-     "date": "2026-12-10",
-     "time": "19:40",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001583/41924"
-    },
-    {
      "date": "2026-12-11",
      "time": "19:45",
      "cinema": "A0274",
@@ -186,13 +165,6 @@
    "backdrop": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
    "trailer": "Dr060OLTodE",
    "screenings": [
-    {
-     "date": "2026-12-10",
-     "time": "20:30",
-     "cinema": "A0274",
-     "format": "OV",
-     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001675/41773"
-    },
     {
      "date": "2026-12-11",
      "time": "20:30",
@@ -260,13 +232,6 @@
    "trailer": "JdSl4RMNtGE",
    "screenings": [
     {
-     "date": "2026-12-10",
-     "time": "20:30",
-     "cinema": "A0696",
-     "format": "OmU",
-     "ticketUrl": "https://www.kinoheld.de/cinema/bremen/city-46-bremen/show/3724335063/diya-blutgeld"
-    },
-    {
      "date": "2026-12-12",
      "time": "20:30",
      "cinema": "A0696",
@@ -324,7 +289,7 @@
     "Yuval Abraham"
    ],
    "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-   "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/AguwqW48n0hHonbZxm9HVJVB9Xy.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
    "trailer": "40KW6knYMo4",
    "screenings": [
@@ -448,7 +413,7 @@
     "Jason Momoa"
    ],
    "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-   "poster": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
    "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
    "trailer": "uJqaGLmZpGo",
    "screenings": [
@@ -668,6 +633,13 @@
      "cinema": "A0274",
      "format": "OV",
      "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37619"
+    },
+    {
+     "date": "2026-12-24",
+     "time": "14:00",
+     "cinema": "A0274",
+     "format": "OV",
+     "ticketUrl": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1281/HO00001608/37345"
     }
    ]
   },
@@ -689,7 +661,7 @@
    ],
    "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
    "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-   "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+   "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "trailer": "Wb8Tq_HD4E8",
    "screenings": [
     {
